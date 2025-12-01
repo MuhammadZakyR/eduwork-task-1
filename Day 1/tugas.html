@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Profil Biodata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Section 1: Navbar -->
+    <header class="navbar" role="banner">
+        <div class="brand">Brand</div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="nav-menu" id="navMenu" role="navigation" aria-label="Utama">
+            <a href="#home">Header</a>
+            <a href="#biodata">Biodata</a>
+            <a href="#portfolio">Portofolio</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Section 2: Judul kiri, gambar kanan -->
+        <section id="home" class="hero" aria-labelledby="judul-profil">
+            <div class="left">
+                <h1 id="judul-profil">Selamat Datang di Website Saya</h1>
+                <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks, Kolom kanan berisi support ini</p>
+                <p>Pesan: Lainnya</p>
+            </div>
+            <div class="right">
+                <img class="avatar" src="https://via.placeholder.com/300x200.png?text=600+x+400" alt="Foto profil">
+            </div>
+        </section>
+
+        <!-- Section 3: About Me (6 box menggunakan tabel) -->
+        <section id="biodata" class="biodata" aria-labelledby="biodata-title">
+            <h2 id="biodata-title">About Me</h2>
+            <p class="biodata-subtitle">A brief introduction about myself</p>
+
+            <table>
+                <tr>
+                    <td>
+                        <div class="box-title">Full Name</div>
+                        <div class="box-sub">John Doe</div>
+                    </td>
+                    <td>
+                        <div class="box-title">Education</div>
+                        <div class="box-sub">Bachelor's Degree</div>
+                    </td>
+                    <td>
+                        <div class="box-title">Pekerjaan</div>
+                        <div class="box-sub">Web Developer</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="box-title">Contact</div>
+                        <div class="box-sub">john@example.com</div>
+                    </td>
+                    <td>
+                        <div class="box-title">Halo</div>
+                        <div class="box-sub">Hello World</div>
+                    </td>
+                    <td>
+                        <div class="box-title">Alamat</div>
+                        <div class="box-sub">Indonesia</div>
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Section 4: Portofolio -->
+        <section id="portfolio">
+            <h2>Portofolio</h2>
+            <div class="portfolio" role="list">
+                <article class="project" role="listitem">
+                    <img src="https://via.placeholder.com/350x200.png?text=350+x+200" alt="Screenshot project 1">
+                    <h3>Proyek 1</h3>
+                    <p>Deskripsi project 1</p>
+                </article>
+
+                <article class="project" role="listitem">
+                    <img src="https://via.placeholder.com/350x200.png?text=350+x+200" alt="Screenshot project 2">
+                    <h3>Proyek 2</h3>
+                    <p>Deskripsi project 2</p>
+                </article>
+
+                <article class="project" role="listitem">
+                    <img src="https://via.placeholder.com/350x200.png?text=350+x+200" alt="Screenshot project 3">
+                    <h3>Proyek 3</h3>
+                    <p>Deskripsi project 3</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
